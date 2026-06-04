@@ -1,0 +1,10 @@
+C:\Users\ikata\OneDrive\ドキュメント\情報基礎実習\JKJsouzou\bin\Debug\JKJsouzou.exe.config
+C:\Users\ikata\OneDrive\ドキュメント\情報基礎実習\JKJsouzou\bin\Debug\JKJsouzou.exe
+C:\Users\ikata\OneDrive\ドキュメント\情報基礎実習\JKJsouzou\bin\Debug\JKJsouzou.pdb
+C:\Users\ikata\OneDrive\ドキュメント\情報基礎実習\JKJsouzou\obj\Debug\JKJsouzou.csprojAssemblyReference.cache
+C:\Users\ikata\OneDrive\ドキュメント\情報基礎実習\JKJsouzou\obj\Debug\JKJsouzou.Form1.resources
+C:\Users\ikata\OneDrive\ドキュメント\情報基礎実習\JKJsouzou\obj\Debug\JKJsouzou.Properties.Resources.resources
+C:\Users\ikata\OneDrive\ドキュメント\情報基礎実習\JKJsouzou\obj\Debug\JKJsouzou.csproj.GenerateResource.cache
+C:\Users\ikata\OneDrive\ドキュメント\情報基礎実習\JKJsouzou\obj\Debug\JKJsouzou.csproj.CoreCompileInputs.cache
+C:\Users\ikata\OneDrive\ドキュメント\情報基礎実習\JKJsouzou\obj\Debug\JKJsouzou.exe
+C:\Users\ikata\OneDrive\ドキュメント\情報基礎実習\JKJsouzou\obj\Debug\JKJsouzou.pdb
